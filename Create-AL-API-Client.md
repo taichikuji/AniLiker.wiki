@@ -14,7 +14,7 @@ It's simple to create your Client!
 
 <img src="https://i.ibb.co/vj04LtH/3.webp"><br/>
 
-4. Now you need to fill the spaces with the name that you want to use as your API Client, and the Redirect URL ( I use http://localhost myself, but you can also use http://127.0.0.1 ). Once you have it, click on "Save".
+4. Now you need to fill the spaces with the name that you want to use as your API Client, and the Redirect URL ( I use https://localhost myself, but you can also use https://127.0.0.1 ). Once you have it, click on "Save".
 
 <img src="https://i.ibb.co/3d1QCdK/4.webp"><br/>
 
