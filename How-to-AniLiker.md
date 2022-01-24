@@ -9,7 +9,7 @@ Before anything, copy, or rename the file to .env .<br/>
 You definitely want to change those empty values with the ones you created, You can see how to do it with my other guide: [Create API client](Create-AL-API-Client) . <br/>
 
 ## Repl Method
-This method involves using the @OkWeeb Repl.it service: <a href="https://replit.com/@OkWeeb/AniLiker"><img src="https://repl.it/badge/github/taichikuji/aniliker" /></a><br/> This is a specific version of AniLiker where dotenv is not used. If you're concerned about privacy regarding Repl.it, stick to the [Local Method](How-to:-AniLiker#Local-Method). No information is going anywhere and this version is also open source. I just modified it to make it easier for anyone to use through Repl.
+This method involves using the @OkWeeb Repl.it service: <a href="https://replit.com/@OkWeeb/AniLiker"><img src="https://repl.it/badge/github/taichikuji/aniliker" /></a><br/> This is a specific version of AniLiker where dotenv is not used. If you're concerned about privacy regarding Repl.it, stick to the [Local Method](How-to-AniLiker#Local-Method). No information is going anywhere and this version is also open source. I just modified it to make it easier for anyone to use through Repl.
 1. To run it, just press on the green "run" button. Wait for a few seconds to start.
 2. Once it starts, paste the information it asks you, it should ask you first the ID, the secret and redirect URI. In that order. <br/>
 
